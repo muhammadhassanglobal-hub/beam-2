@@ -1,0 +1,26 @@
+========================================================
+PIXEL BEAM STUDIO v9.9.2 — GITHUB CLOUD APK & EXE KIT
+========================================================
+
+Is ZIP mein aapki latest updated HTML file aur GitHub Actions workflow shamil hai:
+- .github/workflows/build-release.yml  (Auto Cloud Build: Android APK + Windows EXE)
+- www/index.html                       (APK aur EXE dono ke liye updated source)
+- Pixel_Beam_Studio.html               (Direct browser mein chalane ke liye)
+- main.js + package.json               (Windows .exe Electron setup)
+- capacitor.config.json                (Android .apk Capacitor setup)
+
+--------------------------------------------------------
+1) GITHUB ACTIONS SE 1-CLICK CLOUD BUILD (APK + EXE)
+--------------------------------------------------------
+1. Is ZIP ko extract kar ke saari files (including .github folder!) apne GitHub repo mein upload/push karein.
+2. GitHub repo ke "Actions" tab mein jayein -> "Build Pixel Beam Studio (APK & EXE)" kholein.
+3. Workflow automatically chal parega (ya "Run workflow" button dabayein).
+4. Complete hone par neechay "Artifacts" section se direct download karein:
+   - Pixel-Beam-Studio-Android-APK
+   - Pixel-Beam-Studio-Windows-EXE
+
+--------------------------------------------------------
+2) LOCAL BUILD (OPTIONAL)
+--------------------------------------------------------
+- Windows EXE:  npm install  ->  npm run build:exe
+- Android APK:  npm install  ->  npx cap add android  ->  npx cap sync android  ->  npx cap open android

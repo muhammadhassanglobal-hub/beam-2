@@ -1,0 +1,9 @@
+{
+  "appId": "com.pixelbeam.studio",
+  "appName": "Pixel Beam Studio",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
